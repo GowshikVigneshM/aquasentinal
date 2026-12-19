@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AquaSentinel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🌊 AquaSentinel</h1>
+    <p>AI-Powered Flood-Resilient River Cleaning System</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#monitor">Monitoring</a>
+    <a href="#collection">Collection</a>
+    <a href="#alerts">Alerts</a>
+</nav>
+
+<section class="hero" id="home">
+    <h2>Protect Rivers, Protect Life</h2>
+    <p>Smart river cleaning and flood monitoring system.</p>
+    <h3>SDG 14 – Life Below Water</h3>
+</section>
+
+<section id="monitor">
+    <h2>Live Monitoring Dashboard</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Water Level</h3>
+            <h2><span id="water">42</span> cm</h2>
+        </div>
+
+        <div class="card">
+            <h3>Water Flow</h3>
+            <h2><span id="flow">0.8</span> m/s</h2>
+        </div>
+
+        <div class="card">
+            <h3>Plastic Collected</h3>
+            <h2><span id="plastic">8.4</span> kg</h2>
+        </div>
+
+        <div class="card">
+            <h3>Protection Mode</h3>
+            <h2 id="protection">Standby</h2>
+        </div>
+    </div>
+
+    <h3>System Status</h3>
+    <div id="status" class="status normal">
+        System Operating Normally
+    </div>
+</section>
+
+<section id="collection">
+    <h2>Plastic Collection</h2>
+    <p>Collected plastic waste is monitored through the dashboard.</p>
+    <div class="progress">
+        <div id="progressBar"></div>
+    </div>
+    <p>Collection Basket: <span id="capacity">82</span>%</p>
+</section>
+
+<section id="alerts">
+    <h2>Flood Detection & Alerts</h2>
+    <p id="alert">No flood warning. Water conditions are normal.</p>
+
+    <div class="buttons">
+        <button onclick="normalMode()">Normal</button>
+        <button onclick="warningMode()">Warning</button>
+        <button onclick="floodMode()">Flood Risk</button>
+    </div>
+</section>
+
+<footer>
+    <h3>AquaSentinel</h3>
+    <p>Team Ocean Revivers | KIT</p>
+    <p>SDG 14 – Life Below Water</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
